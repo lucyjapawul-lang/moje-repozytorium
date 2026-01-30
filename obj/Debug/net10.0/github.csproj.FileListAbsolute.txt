@@ -1,0 +1,14 @@
+C:\Users\RitaM\Desktop\Nowyfolder\github\bin\Debug\net10.0\github.exe
+C:\Users\RitaM\Desktop\Nowyfolder\github\bin\Debug\net10.0\github.deps.json
+C:\Users\RitaM\Desktop\Nowyfolder\github\bin\Debug\net10.0\github.runtimeconfig.json
+C:\Users\RitaM\Desktop\Nowyfolder\github\bin\Debug\net10.0\github.dll
+C:\Users\RitaM\Desktop\Nowyfolder\github\bin\Debug\net10.0\github.pdb
+C:\Users\RitaM\Desktop\Nowyfolder\github\obj\Debug\net10.0\github.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RitaM\Desktop\Nowyfolder\github\obj\Debug\net10.0\github.AssemblyInfoInputs.cache
+C:\Users\RitaM\Desktop\Nowyfolder\github\obj\Debug\net10.0\github.AssemblyInfo.cs
+C:\Users\RitaM\Desktop\Nowyfolder\github\obj\Debug\net10.0\github.csproj.CoreCompileInputs.cache
+C:\Users\RitaM\Desktop\Nowyfolder\github\obj\Debug\net10.0\github.dll
+C:\Users\RitaM\Desktop\Nowyfolder\github\obj\Debug\net10.0\refint\github.dll
+C:\Users\RitaM\Desktop\Nowyfolder\github\obj\Debug\net10.0\github.pdb
+C:\Users\RitaM\Desktop\Nowyfolder\github\obj\Debug\net10.0\github.genruntimeconfig.cache
+C:\Users\RitaM\Desktop\Nowyfolder\github\obj\Debug\net10.0\ref\github.dll
