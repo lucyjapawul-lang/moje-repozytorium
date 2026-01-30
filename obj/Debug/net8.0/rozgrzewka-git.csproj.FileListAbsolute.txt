@@ -1,0 +1,15 @@
+C:\Users\RitaM\Desktop\Nowyfolder\super-repo\obj\Debug\net8.0\rozgrzewka-git.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RitaM\Desktop\Nowyfolder\super-repo\obj\Debug\net8.0\rozgrzewka-git.AssemblyInfoInputs.cache
+C:\Users\RitaM\Desktop\Nowyfolder\super-repo\obj\Debug\net8.0\rozgrzewka-git.AssemblyInfo.cs
+C:\Users\RitaM\Desktop\Nowyfolder\super-repo\obj\Debug\net8.0\rozgrzewka-git.csproj.CoreCompileInputs.cache
+C:\Users\RitaM\Desktop\Nowyfolder\super-repo\obj\Debug\net8.0\rozgrzewka-git.sourcelink.json
+C:\Users\RitaM\Desktop\Nowyfolder\super-repo\bin\Debug\net8.0\rozgrzewka-git.exe
+C:\Users\RitaM\Desktop\Nowyfolder\super-repo\bin\Debug\net8.0\rozgrzewka-git.deps.json
+C:\Users\RitaM\Desktop\Nowyfolder\super-repo\bin\Debug\net8.0\rozgrzewka-git.runtimeconfig.json
+C:\Users\RitaM\Desktop\Nowyfolder\super-repo\bin\Debug\net8.0\rozgrzewka-git.dll
+C:\Users\RitaM\Desktop\Nowyfolder\super-repo\bin\Debug\net8.0\rozgrzewka-git.pdb
+C:\Users\RitaM\Desktop\Nowyfolder\super-repo\obj\Debug\net8.0\rozgrzewka-git.dll
+C:\Users\RitaM\Desktop\Nowyfolder\super-repo\obj\Debug\net8.0\refint\rozgrzewka-git.dll
+C:\Users\RitaM\Desktop\Nowyfolder\super-repo\obj\Debug\net8.0\rozgrzewka-git.pdb
+C:\Users\RitaM\Desktop\Nowyfolder\super-repo\obj\Debug\net8.0\rozgrzewka-git.genruntimeconfig.cache
+C:\Users\RitaM\Desktop\Nowyfolder\super-repo\obj\Debug\net8.0\ref\rozgrzewka-git.dll
